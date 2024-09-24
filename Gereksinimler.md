@@ -334,7 +334,7 @@ Kullanıcı Güncelleme Sayfasında aşağıdaki kısımlar gözükecektir.
 
 ## **Kullanıcı Rol İstekleri Görüntüleme Sayfası-ADMİN**
 
--Admin rol değişikliğinde bulunan kullanıcıları tek seferde görebilecektir.
+-Admin rol değişikliğinde bulunan kullanıcıları bir liste halinde görebilecektir.
 
 -Listeleme ekranında kişinin adı-soyadı, emaili, hangi role yükselmek istediği yazacaktır.
 

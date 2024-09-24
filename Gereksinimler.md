@@ -105,18 +105,18 @@ Sistemde 4 farklı kullanıcı rolü olacaktır:
 ## **Kullanıcı Rol İsteği Gönderme Sayfası**
 
 -Kullanıcılar eğer kullanıcı rolüne sahip ise yazar olma rolüne ait, eğer yazar ise moderatör olma rolüne ait butonu ekranda görebilecektir.
+
 -Butona basıldığında bir onay pop-up'ı çıkıp pop-up'da, "(Rol Adı) isteği göndermek istediğinize emin misiniz? Yazı yazma süreci hakkında daha fazla bilgi için https://gelecekbilimde.net/sitemizde-bir-yazi-nasil-yayimlaniyor/ yazısını ziyaret ediniz(Yazının başlığı yazılıp köprü eklenebilir.)
+
 -Kişi isteği gönderdikten sonra profil sekmesinin altında gözükecek rol değişikliği isteklerim sekmesinden rol değişikliğinin durumunu görebilecektir. Aşağıdaki statüler olabilir.
+
 -Değerlendirme(IN_ASSESSMENT)
+
 -Red(Rejected)
+
 -Onaylandı(Confirmed)
 
 -Sayfanın alt kısmında "Eğer isteğiniz hakkında detaylı bilgi edinmek istiyorsanız yazi.isleri@gelecekbilimde.net adresi ile iletişime geçiniz." yazacaktır.
-
-
-
-
-
 
 ## Kullanıcı Kaydı
 
@@ -335,8 +335,11 @@ Kullanıcı Güncelleme Sayfasında aşağıdaki kısımlar gözükecektir.
 ## **Kullanıcı Rol İstekleri Görüntüleme Sayfası-ADMİN**
 
 -Admin rol değişikliğinde bulunan kullanıcıları tek seferde görebilecektir.
+
 -Listeleme ekranında kişinin adı-soyadı, emaili, hangi role yükselmek istediği yazacaktır.
+
 -Listeleme ekranında hızlı düzenleme için Onayla ve Reddet butonları yer alacaktır.
+
 -Bu ekranda kişinin üzerine tıklandığında kişinin profil detay sayfasına gidilecektir.
 
 ##

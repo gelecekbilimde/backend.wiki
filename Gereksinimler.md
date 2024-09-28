@@ -42,6 +42,10 @@ Kullanıcıların profilini içerir. Giriş yapan her kullanıcı kullanıcılar
 - **Gender (Cinsiyet)**: Kullanıcı cinsiyeti. Değerler: `MALE`, `FEMALE`, `UNDEFINED` (Belirtmek istemeyen kullanıcılar için).
 - Takipçi sayısı
 - **Role (Kullanıcı Rolü)**: Kullanıcının rolü. Değerler: `USER`, `AUTHOR`, `MODERATOR`, `ADMIN`
+- **Status**: Kullanıcının durumu.
+`ACTIVE`: Kullanıcı aktif durumda.
+`IN_BLACKLIST`: Kullanıcı engellenmiş.
+`INACTIVE`: Kullanıcı pasif veya devre dışı.
 - Kullanıcının yazdığı yazılar ( Aşağıdaki ekran görüntüsü yazıların nasıl görünmesi için örnek temsil etmektedir.)
     - Başlık
     - Özet Bilgisi

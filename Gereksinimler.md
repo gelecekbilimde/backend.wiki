@@ -252,20 +252,6 @@ Mesaj kısmına ek olarak Moderatör tarafındaki checkboxları yazar sadece oku
 
 ## 
 
-## Yazıları Listeleme Ekranı - Admin Paneli, Admin ve Moderatör İçin
-
-Yazıların adminler tarafında listelendiği ekranda aşağıdaki kısımlar gözükecektir.
-
-- Başlık
-- Kapak Fotoğrafı
-- Paylaşan Kullanıcı
-- Beğeni Sayısı
-- Yorum Sayısı
-- Özet
-- Yazının paylaşılma tarihi
-
-Eğer admin veya moderatör yazının detayına gitmek isterse Yazı Edit sayfasına gidecektir.
-
 ### Ek Açıklamalar
 
 - Authors kısmındaki her yazarın yazılarına erişirken author olarak eklendiği her yazı gözükecektir.

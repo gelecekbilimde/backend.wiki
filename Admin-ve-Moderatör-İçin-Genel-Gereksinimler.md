@@ -1,5 +1,3 @@
-**Admin ve Moderatör İçin**  **Genel Gereksinimler**
-
 Bu gereksinim dosyası, Admin ve Moderatör paneli için gerekli olan tüm işlevleri, ekranları ve kullanıcı etkileşimlerini içermektedir. Admin ve moderatörlerin platformdaki içerikleri, kullanıcıları, izinleri ve diğer verileri yönetmesi için gereken işlevler aşağıda sıralanmıştır.
 
 **1.Temel Gereksinimler:**

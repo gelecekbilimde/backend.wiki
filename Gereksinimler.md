@@ -295,11 +295,22 @@ Yazıların adminler tarafında listelendiği ekranda aşağıdaki kısımlar g�
 Eğer admin veya moderatör yazının detayına gitmek isterse Yazı Edit sayfasına gidecektir.
 
 ## Kullanıcıları Listeleme Ekranı - Admin
-- Adminler tüm kullanıcıları listeleyebileceklerdir.
-- Bu ekranda kişilerin adı,soyadı, emaili, eğitim seviyesi, rolü yer alacaktır.
-- Kullanıcı profilini güncellemek için profili güncelle tarzı bir buton olabilir.
-- Kullanıcıları silmek için silme butonu olabilir. Burada silmek yerine kullanıcı profilini pasif hale çevirmek kullanılabilir.
-- Admin kullanıcıları ekranda gözüken ad, email, eğitim seviyesi ve rol seviyelerine göre filtreleyebilir. 
+Bu sayfa admin içindir.
+
+Email: Kullanıcıların sisteme giriş yapabilmesi için gerekli e-posta adresi.
+Password: Kullanıcıların hesaplarına erişim sağlayacak şifre.
+First Name: Kullanıcının adı.
+Last Name: Kullanıcının soyadı.
+Avatar: Profil fotoğrafı.
+Biyografi: Kullanıcının kendisi hakkında yazacağı kısa açıklama (description). Bu açıklamanın uzunluğuna bağlı olarak sadece ilk 200 karakter gözükebilir.
+Doğum Tarihi: Kullanıcının doğum tarihi.
+Degree (Eğitim Seviyesi): Kullanıcının eğitim düzeyi. Değerler: PRIMARY_SCHOOL, MIDDLE_SCHOOL, HIGH_SCHOOL, ASSOCIATE, BACHELOR, MASTER, DOCTORATE.
+Gender (Cinsiyet): Kullanıcı cinsiyeti. Değerler: MALE, FEMALE, UNDEFINED (Belirtmek istemeyen kullanıcılar için).
+Role (Kullanıcı Rolü): Kullanıcının rolü. Değerler: USER, AUTHOR, MODERATOR, ADMIN
+
+Bu sayfada kullanıcıların profilini güncellemek için bir düzenle butonu olabilir
+Kullanıcının profilini pasif hale getirmek için pasifleştir tarzı bir buton olabilir.
+Kullanıcılar bu sayfada gözüken ad-soyad, email, eğitim seviyesi, rol bilgilerine göre filtrelenebilir.
 
 ## Kategori Ekleme Ekranı - Moderatör, Admin
 

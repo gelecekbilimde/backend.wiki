@@ -6,20 +6,6 @@ Aşağıda belirtilen gereksinimler, platformun yayına alınacak **FAZ-1** aşa
 
 Faz-1 aşamasında öncelikli olarak kullanıcılar kendi yazılarını yükleyebilecek, yazıları hakkında geri dönüt alabilecek, diğer yazarların yazılarını okuyabilecek, beğenebilecek, yorum yapabilecek,istedikleri yazarları takip edebilecek ve kendi profilini editleyebilecektir.
 
-## **Kullanıcı Listeleme Sayfası**
-
-Bu sayfa admin içindir.
-
-- **Email**: Kullanıcıların sisteme giriş yapabilmesi için gerekli e-posta adresi.
-- **Password**: Kullanıcıların hesaplarına erişim sağlayacak şifre.
-- **First Name**: Kullanıcının adı.
-- **Last Name**: Kullanıcının soyadı.
-- **Avatar**: Profil fotoğrafı.
-- **Biyografi**: Kullanıcının kendisi hakkında yazacağı kısa açıklama (description).
-- **Doğum Tarihi**: Kullanıcının doğum tarihi.
-- **Degree (Eğitim Seviyesi)**: Kullanıcının eğitim düzeyi. Değerler: `PRIMARY_SCHOOL`, `MIDDLE_SCHOOL`, `HIGH_SCHOOL`, `ASSOCIATE`, `BACHELOR`, `MASTER`, `DOCTORATE`.
-- **Gender (Cinsiyet)**: Kullanıcı cinsiyeti. Değerler: `MALE`, `FEMALE`, `UNDEFINED` (Belirtmek istemeyen kullanıcılar için).
-- **Role (Kullanıcı Rolü)**: Kullanıcının rolü. Değerler: `USER`, `AUTHOR`, `MODERATOR`, `ADMIN`
 
 ## Kullanıcı Detay Sayfası
 

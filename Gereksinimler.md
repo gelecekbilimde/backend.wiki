@@ -294,6 +294,13 @@ Yazıların adminler tarafında listelendiği ekranda aşağıdaki kısımlar g�
 
 Eğer admin veya moderatör yazının detayına gitmek isterse Yazı Edit sayfasına gidecektir.
 
+## Kullanıcıları Listeleme Ekranı - Admin
+- Adminler tüm kullanıcıları listeleyebileceklerdir.
+- Bu ekranda kişilerin adı,soyadı, emaili, eğitim seviyesi, rolü yer alacaktır.
+- Kullanıcı profilini güncellemek için profili güncelle tarzı bir buton olabilir.
+- Kullanıcıları silmek için silme butonu olabilir. Burada silmek yerine kullanıcı profilini pasif hale çevirmek kullanılabilir.
+- Admin kullanıcıları ekranda gözüken ad, email, eğitim seviyesi ve rol seviyelerine göre filtreleyebilir. 
+
 ## Kategori Ekleme Ekranı - Moderatör, Admin
 
 - Kategorinin adı
@@ -337,6 +344,8 @@ Kullanıcı Güncelleme Sayfasında aşağıdaki kısımlar gözükecektir.
 -Admin rol değişikliğinde bulunan kullanıcıları bir liste halinde görebilecektir.
 
 -Listeleme ekranında kişinin adı-soyadı, emaili, hangi role yükselmek istediği yazacaktır.
+
+-Bu ekranda admin bekleyen istekleri ve reddedilen istekleri görebilir. Reddedilen istekleri admin isterse silebilir.
 
 -Listeleme ekranında hızlı düzenleme için Onayla ve Reddet butonları yer alacaktır.
 

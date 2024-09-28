@@ -254,7 +254,6 @@ Mesaj kısmına ek olarak Moderatör tarafındaki checkboxları yazar sadece oku
 
 ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/aa951bfe-fc6c-40de-a4ea-462c73d4e5cc/df913e5a-f31d-402b-882d-8f4cb9fbd2b3/image.png)
 
-## 
 
 ### Ek Açıklamalar
 
@@ -267,89 +266,3 @@ Kullanıcılar takipçilerini ve takip ettiklerini görebilecektir. Bu kısımda
 Takip ettiği kişiyi çıkarabilir.
 
 ---
-
-## ADMIN VE MODERATOR İÇİN OLAN EKRANLAR
-
-## Yazıları Listeleme Ekranı - Admin Paneli, Admin ve Moderatör İçin
-
-Yazıların adminler tarafında listelendiği ekranda aşağıdaki kısımlar gözükecektir.
-
-- Başlık
-- Kapak Fotoğrafı
-- Paylaşan Kullanıcı
-- Beğeni Sayısı
-- Yorum Sayısı
-- Özet
-- Yazının paylaşılma tarihi
-
-Eğer admin veya moderatör yazının detayına gitmek isterse Yazı Edit sayfasına gidecektir.
-
-## Kullanıcıları Listeleme Ekranı - Admin
-Bu sayfa admin içindir.
-
-Email: Kullanıcıların sisteme giriş yapabilmesi için gerekli e-posta adresi.
-Password: Kullanıcıların hesaplarına erişim sağlayacak şifre.
-First Name: Kullanıcının adı.
-Last Name: Kullanıcının soyadı.
-Avatar: Profil fotoğrafı.
-Biyografi: Kullanıcının kendisi hakkında yazacağı kısa açıklama (description). Bu açıklamanın uzunluğuna bağlı olarak sadece ilk 200 karakter gözükebilir.
-Doğum Tarihi: Kullanıcının doğum tarihi.
-Degree (Eğitim Seviyesi): Kullanıcının eğitim düzeyi. Değerler: PRIMARY_SCHOOL, MIDDLE_SCHOOL, HIGH_SCHOOL, ASSOCIATE, BACHELOR, MASTER, DOCTORATE.
-Gender (Cinsiyet): Kullanıcı cinsiyeti. Değerler: MALE, FEMALE, UNDEFINED (Belirtmek istemeyen kullanıcılar için).
-Role (Kullanıcı Rolü): Kullanıcının rolü. Değerler: USER, AUTHOR, MODERATOR, ADMIN
-
-Bu sayfada kullanıcıların profilini güncellemek için bir düzenle butonu olabilir
-Kullanıcının profilini pasif hale getirmek için pasifleştir tarzı bir buton olabilir.
-Kullanıcılar bu sayfada gözüken ad-soyad, email, eğitim seviyesi, rol bilgilerine göre filtrelenebilir.
-
-## Kategori Ekleme Ekranı - Moderatör, Admin
-
-- Kategorinin adı
-- Ebeveyn Kategorisi
-- Kategorinin Açıklaması
-
-## Edit Aşamasındaki Yazı - Moderatör
-
-Moderatörler bir yazıyı editlerken aşağıdaki kısımları görebilecektir.
-
-- Kapak fotoğrafı
-- Yazının başlığı
-- Özeti (En fazla 200 karakter olabilecek bir özet olmalıdır.)
-- Kategoriler ( Bir yazının birden fazla kategorisi olabilir.)
-- İçeriği
-    - İçerik yazılırken yazının içindeki bazı kelimelere link eklenebilir.
-- İçerikte belirli alanlara fotoğraf eklenebilir.
-- Kaynakları
-    - Kaynaklar ile yazının içinde o kaynağın kullanıldığı yerle bir ilişki yapılmalıdır.
-- Etiketleri
-- Yazıya ilgili kısımlara mesaj eklemek için olan bir ekran
-- Yazının kontrolleri ile ilgili bir checkbox sistemi yapılabilir. Bu checkbox sisteminde 3 kontrol olacaktır.
-    - Kaynak Kontrolü
-    - Yazım Hatası Kontrolü
-    - Tehlikeli İçerik Kontrolü
-- Ekranda yer alacak bir buton ile yazı kullanıcıya request edit statüsünde geri gönderilebilir, yazı yayınlanabilir ve ya yazı reddedilebilir.
-- Yazı yayınlandı ise statüsü PUBLISHED olacaktır.
-- Yazı reddedildi ise statüsü REJECTED olacaktır.
-- Eğer yazı publish edildi ise yazının yorumları da ekranda gözükecektir.
-
-## Kullanıcı Güncelleme Sayfası - ADMİN
-
-Kullanıcı Güncelleme Sayfasında aşağıdaki kısımlar gözükecektir.
-
-- Parola için sıfırlama isteği yollayabilir.
-- Kullanıcıların yazıları arasında herhangi bir yazı çıkartılabilir veya yazı eklenebilir.
-- Kullanıcıya ait geriye kalan tüm kısımlar admin tarafından güncellenebilir.
-
-## **Kullanıcı Rol İstekleri Görüntüleme Sayfası-ADMİN**
-
--Admin rol değişikliğinde bulunan kullanıcıları bir liste halinde görebilecektir.
-
--Listeleme ekranında kişinin adı-soyadı, emaili, hangi role yükselmek istediği yazacaktır.
-
--Bu ekranda admin bekleyen istekleri ve reddedilen istekleri görebilir. Reddedilen istekleri admin isterse silebilir.
-
--Listeleme ekranında hızlı düzenleme için Onayla ve Reddet butonları yer alacaktır.
-
--Bu ekranda kişinin üzerine tıklandığında kişinin profil detay sayfasına gidilecektir.
-
-##

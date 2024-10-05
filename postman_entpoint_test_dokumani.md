@@ -1,5 +1,5 @@
 # Mevcut postman Entpoint test
-# **PUBLİC API TEST# **
+# PUBLİC API TEST
 # METOD TYPE :POST
 ## {{API_URL}} /api/v1/auth/login
 ## rquest body :
@@ -8,7 +8,7 @@
 "password": "{{PASSWORD}}"
 }
 `
-**200 Dönüyor :**
+## 200 Dönüyor :
 ## response body:
 ![image](https://github.com/user-attachments/assets/aa65cf7a-03d7-4c9f-849e-847f88699fc2)
 ## DATABASE
